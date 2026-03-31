@@ -1,0 +1,15 @@
+-Primero hay que asegurarse que moveit este instalado
+             rospack find moveit_setup_assistant
+-Si no esta instalado se instala
+             sudo apt update                         ///este comando se tarda un poco y si se pegan las 2 lineas la segunda no corre//
+     -esperar que termine de correr el comando anterior para poner el siguiente
+             sudo apt install ros-noetic-moveit      
+      ///luego verifico con el codigo de arriba para asegurar///   
+    -corro las siguientes 2 
+             source /opt/ros/noetic/setup.bash
+             source ~/catkin_ws/devel/setup.bash
+
+ 
+-corro el asistente
+             roslaunch moveit_setup_assistant setup_assistant.launch
+- sigo instrucciones del video

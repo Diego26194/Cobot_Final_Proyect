@@ -1,0 +1,11 @@
+1-Instalo ROS
+
+2-Programas a instalar
+
+3-Ordenar Carpeta
+
+4-Pegar archivos
+
+5-Instalar Moveit
+
+6-Compilar

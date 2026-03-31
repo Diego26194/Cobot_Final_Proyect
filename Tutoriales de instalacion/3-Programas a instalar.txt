@@ -1,0 +1,30 @@
+/// mlocate ///
+          sudo apt install mlocate
+          sudo updatedb
+          
+/// libfcl ///
+          locate libfcl.so    (verifico)
+          sudo apt update  
+          sudo apt install libfcl-dev
+          locate libfcl.so    (verifico)
+/// TinyDB ///
+          pip install tinydb
+          pip show tinydb
+/// Rosserial ///
+          sudo apt update
+          sudo apt install ros-noetic-rosserial
+          sudo apt install ros-noetic-rosserial-arduino
+          rosrun rosserial_arduino make_libraries.py ~/sketchbook/libraries
+          rospack find rosserial           (verifico)
+          rospack find rosserial_arduino   (verifico)
+
+rosrun rosserial_python serial_node.py _port:=/dev/ttyACM0 _baud:=115200
+
+
+
+
+          
+          
+
+            
+

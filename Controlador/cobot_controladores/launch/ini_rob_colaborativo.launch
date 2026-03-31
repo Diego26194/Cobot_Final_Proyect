@@ -1,0 +1,20 @@
+<launch>
+    
+    <!-- Lanzar inicio.launch primero -->
+    <include file="$(find cobot_controladores)/launch/inicio.launch" />
+
+   
+        
+    <!-- Ejecutar los dos scripts Python -->
+    <node name="modo_lectura" pkg="cobot_controladores" type="modo_lectura.py" output="screen" />
+    <node name="trayectoria" pkg="cobot_controladores" type="trayectoria.py" output="screen" />
+    <node name="publicacion_posicion_real" pkg="cobot_controladores" type="publicacion_posicion_real.py" output="screen" />
+    <node name="controlador_cobot" pkg="cobot_controladores" type="controlador_rutina_prueba.py" output="screen" />
+
+        <!-- Lanzar rosbridge_websocket.launch -->
+    <!-- <include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch" />  -->
+
+    
+</launch>
+
+

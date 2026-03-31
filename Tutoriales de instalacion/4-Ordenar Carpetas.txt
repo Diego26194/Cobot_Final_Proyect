@@ -1,0 +1,46 @@
+-Primero ingreso en el entorno de trabajo
+            
+            cd ~/catkin_ws/src
+
+-creo las carpetas de los proyectos
+            mkdir cobot_niryo
+            mkdir dobot
+-Creo las Los paquetes importantes y luego las carpetas interiores que veo importantes(hago esto para cada proyecto)
+ -cobot_niryo:
+    -Primero me situo en la carpeta donde voy a crear los paquetes
+            cd cobot_niryo
+    -Creo los paquetes        
+            catkin_create_pkg niryo_description rospy roscpp
+            catkin_create_pkg niryo_moveit_config rospy roscpp
+            catkin_create_pkg niryo_controladores rospy roscpp
+    -ingreso en la carpeta "niryo_description" y creo las carpetas necesarias
+            cd niryo_description
+            mkdir -p urdf
+            mkdir -p meshes
+            
+            
+-Repito para la ptra capeta
+  vuelvo primero a la carpeta "catkin_ws/src"
+            cd ../.. 
+                        
+            
+ -dobot:
+    -Primero me situo en la carpeta donde voy a crear los paquetes
+            cd dobot
+    -Creo los paquetes        
+            catkin_create_pkg dobot_description rospy roscpp
+            catkin_create_pkg dobot_moveit_config rospy roscpp
+            catkin_create_pkg dobot_controladores rospy roscpp
+    -ingreso en la carpeta "dobot_description" y creo las carpetas necesarias
+            cd dobot_description
+            mkdir -p urdf
+            mkdir -p meshes
+            
+-Por ultimo compilar todo
+            cd
+            cd ~/catkin_ws
+            catkin_make
+            
+
+            
+
